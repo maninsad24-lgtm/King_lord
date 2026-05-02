@@ -1,0 +1,2 @@
+# King_lord
+Terserah
